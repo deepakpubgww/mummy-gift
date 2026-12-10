@@ -1,0 +1,2146 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>18 March — Mummy Ka Birthday Special Gift ❤️</title>
+    <style>
+        /* =========================================================
+           100% SELF-CONTAINED CSS (Zero external CDN dependencies)
+           ========================================================= */
+        :root {
+            --bg-cream: #fffdf9;
+            --card-white: #ffffff;
+            --rose-primary: #be185d;
+            --rose-dark: #9d174d;
+            --rose-light: #fdf2f8;
+            --amber-primary: #d97706;
+            --amber-light: #fffbeb;
+            --emerald-primary: #059669;
+            --emerald-dark: #047857;
+            --emerald-light: #ecfdf5;
+            --slate-900: #0f172a;
+            --slate-800: #1e293b;
+            --slate-700: #334155;
+            --slate-600: #475569;
+            --slate-500: #64748b;
+            --slate-400: #94a3b8;
+            --slate-200: #e2e8f0;
+            --slate-100: #f1f5f9;
+            --slate-50: #f8fafc;
+            --radius-xl: 24px;
+            --radius-lg: 16px;
+            --radius-md: 12px;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            -webkit-tap-highlight-color: transparent;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            background-color: var(--bg-cream);
+            color: var(--slate-800);
+            line-height: 1.5;
+            min-height: 100vh;
+            overflow-x: hidden;
+        }
+
+        button, a, input, label {
+            pointer-events: auto;
+            touch-action: manipulation;
+        }
+
+        button {
+            cursor: pointer;
+            border: none;
+            font-family: inherit;
+        }
+
+        .hidden {
+            display: none !important;
+        }
+
+        .container {
+            max-width: 500px;
+            margin: 0 auto;
+            padding: 16px 14px 48px;
+        }
+
+        /* Toast Notification */
+        #toastBox {
+            position: fixed;
+            top: 16px;
+            left: 50%;
+            transform: translateX(-50%);
+            z-index: 9999;
+            width: 92%;
+            max-width: 400px;
+            background: var(--slate-900);
+            color: #ffffff;
+            padding: 13px 16px;
+            border-radius: 16px;
+            box-shadow: 0 12px 30px rgba(15, 23, 42, 0.28);
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 13.5px;
+            font-weight: 600;
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            animation: slideDown 0.22s ease-out;
+        }
+
+        @keyframes slideDown {
+            from { opacity: 0; transform: translate(-50%, -12px); }
+            to { opacity: 1; transform: translate(-50%, 0); }
+        }
+
+        .toast-dot {
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            background: #10b981;
+            flex-shrink: 0;
+        }
+
+        .toast-dot.error {
+            background: #f43f5e;
+        }
+
+        /* Top Bar */
+        .top-bar {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 8px;
+            margin-bottom: 14px;
+            flex-wrap: wrap;
+        }
+
+        .date-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 6px 12px;
+            border-radius: 999px;
+            background: #fef3c7;
+            color: #92400e;
+            border: 1px solid #fde68a;
+            font-size: 12px;
+            font-weight: 800;
+        }
+
+        .top-actions {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .btn-pill {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 7px 12px;
+            border-radius: 999px;
+            font-size: 12px;
+            font-weight: 700;
+            transition: transform 0.12s ease, background 0.15s ease;
+        }
+
+        .btn-pill:active {
+            transform: scale(0.96);
+        }
+
+        .btn-share {
+            background: var(--emerald-primary);
+            color: #ffffff;
+        }
+
+        .btn-admin {
+            background: #ffffff;
+            color: var(--slate-700);
+            border: 1px solid var(--slate-200);
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+        }
+
+        /* Main Cards */
+        .card {
+            background: var(--card-white);
+            border-radius: var(--radius-xl);
+            border: 1px solid #fde68a;
+            box-shadow: 0 10px 28px rgba(180, 83, 9, 0.06);
+            overflow: hidden;
+            margin-bottom: 18px;
+        }
+
+        /* Hero Banner */
+        .hero-banner {
+            background: linear-gradient(135deg, #be185d 0%, #e11d48 52%, #d97706 100%);
+            color: #ffffff;
+            padding: 24px 20px;
+            text-align: center;
+        }
+
+        .avatar-wrap {
+            width: 86px;
+            height: 86px;
+            margin: 0 auto 12px;
+            border-radius: 50%;
+            padding: 3px;
+            background: linear-gradient(45deg, #fde047, #ffffff);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.18);
+            position: relative;
+        }
+
+        .avatar-inner {
+            width: 100%;
+            height: 100%;
+            border-radius: 50%;
+            background: #ffffff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+            font-size: 36px;
+        }
+
+        .avatar-inner img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .maa-tag {
+            position: absolute;
+            bottom: -2px;
+            right: -2px;
+            background: #fbbf24;
+            color: var(--slate-900);
+            font-size: 10px;
+            font-weight: 800;
+            padding: 2px 8px;
+            border-radius: 999px;
+            border: 2px solid #ffffff;
+        }
+
+        .hero-title {
+            font-size: 21px;
+            font-weight: 800;
+            line-height: 1.3;
+            letter-spacing: -0.01em;
+        }
+
+        .hero-sub {
+            margin-top: 8px;
+            font-size: 13.5px;
+            color: #ffe4e6;
+            line-height: 1.5;
+        }
+
+        .hero-sub strong {
+            color: #fef08a;
+        }
+
+        /* Progress Section */
+        .progress-box {
+            padding: 18px 20px;
+            background: #fffbeb;
+            border-bottom: 1px solid #fde68a;
+        }
+
+        .progress-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-end;
+            margin-bottom: 10px;
+            gap: 10px;
+        }
+
+        .progress-label {
+            font-size: 11px;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.05em;
+            color: var(--slate-500);
+        }
+
+        .progress-amount {
+            font-size: 24px;
+            font-weight: 800;
+            color: var(--slate-900);
+            line-height: 1.2;
+        }
+
+        .progress-goal {
+            font-size: 13px;
+            font-weight: 600;
+            color: var(--slate-500);
+        }
+
+        .pct-badge {
+            display: inline-block;
+            padding: 4px 10px;
+            border-radius: 10px;
+            background: #fef3c7;
+            border: 1px solid #fcd34d;
+            color: #78350f;
+            font-size: 11.5px;
+            font-weight: 800;
+        }
+
+        .supporter-txt {
+            font-size: 11.5px;
+            font-weight: 600;
+            color: var(--slate-600);
+            margin-top: 4px;
+            text-align: right;
+        }
+
+        .bar-track {
+            width: 100%;
+            height: 12px;
+            background: #e2e8f0;
+            border-radius: 999px;
+            overflow: hidden;
+            padding: 2px;
+        }
+
+        .bar-fill {
+            height: 100%;
+            background: linear-gradient(90deg, #be185d, #e11d48, #d97706);
+            border-radius: 999px;
+            transition: width 0.5s ease;
+            min-width: 8px;
+        }
+
+        /* Card Body */
+        .card-body {
+            padding: 20px;
+            display: flex;
+            flex-direction: column;
+            gap: 18px;
+        }
+
+        .section-row-head {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 10px;
+            gap: 8px;
+        }
+
+        .section-title-sm {
+            font-size: 14px;
+            font-weight: 800;
+            color: var(--slate-800);
+        }
+
+        .chip-rose {
+            font-size: 11px;
+            font-weight: 700;
+            color: var(--rose-primary);
+            background: var(--rose-light);
+            border: 1px solid #fbcfe8;
+            padding: 3px 9px;
+            border-radius: 999px;
+        }
+
+        /* Quick Amount Buttons */
+        .amt-grid {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 8px;
+        }
+
+        .amt-btn {
+            padding: 13px 6px;
+            border-radius: 14px;
+            border: 2px solid var(--slate-200);
+            background: #ffffff;
+            color: var(--slate-800);
+            font-size: 17px;
+            font-weight: 800;
+            transition: all 0.15s ease;
+        }
+
+        .amt-btn:active {
+            transform: scale(0.95);
+        }
+
+        .amt-btn.selected {
+            border-color: var(--rose-primary);
+            background: var(--rose-light);
+            color: var(--rose-primary);
+            box-shadow: 0 4px 12px rgba(190, 24, 93, 0.16);
+        }
+
+        .input-wrap {
+            position: relative;
+            margin-top: 10px;
+        }
+
+        .input-prefix {
+            position: absolute;
+            left: 14px;
+            top: 50%;
+            transform: translateY(-50%);
+            font-weight: 800;
+            color: var(--slate-500);
+            font-size: 15px;
+        }
+
+        .text-input {
+            width: 100%;
+            padding: 12px 14px;
+            border-radius: 14px;
+            border: 1.5px solid var(--slate-200);
+            background: var(--slate-50);
+            font-size: 14px;
+            font-weight: 600;
+            color: var(--slate-900);
+            outline: none;
+            transition: border-color 0.15s ease, background 0.15s ease;
+        }
+
+        .text-input:focus {
+            border-color: var(--rose-primary);
+            background: #ffffff;
+        }
+
+        .text-input.with-prefix {
+            padding-left: 32px;
+        }
+
+        /* QR Code Box */
+        .qr-box {
+            background: linear-gradient(180deg, #fffbeb 0%, #ffffff 100%);
+            border: 2px dashed #fcd34d;
+            border-radius: 20px;
+            padding: 18px 14px;
+            text-align: center;
+        }
+
+        .scan-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            padding: 4px 12px;
+            border-radius: 999px;
+            background: var(--emerald-light);
+            border: 1px solid #a7f3d0;
+            color: #065f46;
+            font-size: 11.5px;
+            font-weight: 800;
+            margin-bottom: 12px;
+        }
+
+        .qr-frame {
+            width: 215px;
+            height: 215px;
+            margin: 0 auto 12px;
+            background: #ffffff;
+            padding: 12px;
+            border-radius: 18px;
+            border: 2px solid var(--slate-200);
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.06);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            position: relative;
+        }
+
+        .qr-frame img {
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+            border-radius: 8px;
+        }
+
+        .selected-amt-note {
+            font-size: 12.5px;
+            font-weight: 700;
+            color: var(--slate-600);
+            margin-bottom: 12px;
+        }
+
+        .selected-amt-note span {
+            color: var(--rose-primary);
+            font-size: 14px;
+            font-weight: 800;
+        }
+
+        .qr-btn-row {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 8px;
+        }
+
+        .btn-sm {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+            padding: 10px 14px;
+            border-radius: 12px;
+            font-size: 12px;
+            font-weight: 800;
+            transition: transform 0.12s ease;
+        }
+
+        .btn-sm:active {
+            transform: scale(0.96);
+        }
+
+        .btn-dark {
+            background: var(--slate-900);
+            color: #ffffff;
+        }
+
+        .btn-rose-soft {
+            background: var(--rose-light);
+            color: var(--rose-primary);
+            border: 1px solid #fbcfe8;
+        }
+
+        /* UPI Copy Box */
+        .upi-box {
+            background: var(--emerald-light);
+            border: 1.5px solid #a7f3d0;
+            border-radius: 16px;
+            padding: 12px 14px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+        }
+
+        .upi-meta {
+            min-width: 0;
+        }
+
+        .upi-payee {
+            font-size: 11px;
+            font-weight: 800;
+            text-transform: uppercase;
+            color: #065f46;
+        }
+
+        .upi-id-val {
+            font-size: 14px;
+            font-weight: 800;
+            color: var(--slate-900);
+            word-break: break-all;
+            margin-top: 2px;
+        }
+
+        .btn-copy {
+            background: #ffffff;
+            color: #065f46;
+            border: 1px solid #6ee7b7;
+            padding: 9px 12px;
+            border-radius: 12px;
+            font-size: 12px;
+            font-weight: 800;
+            flex-shrink: 0;
+        }
+
+        .btn-copy:active {
+            transform: scale(0.95);
+        }
+
+        /* Primary CTA Pay Button */
+        .btn-pay-primary {
+            width: 100%;
+            padding: 15px 18px;
+            border-radius: 16px;
+            background: linear-gradient(135deg, #059669 0%, #10b981 100%);
+            color: #ffffff;
+            font-size: 16px;
+            font-weight: 800;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            box-shadow: 0 8px 20px rgba(5, 150, 105, 0.25);
+            transition: transform 0.12s ease;
+        }
+
+        .btn-pay-primary:active {
+            transform: scale(0.98);
+        }
+
+        .btn-link-secondary {
+            width: 100%;
+            padding: 11px 14px;
+            border-radius: 14px;
+            background: var(--slate-100);
+            color: var(--slate-700);
+            border: 1px solid var(--slate-200);
+            font-size: 12.5px;
+            font-weight: 800;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+        }
+
+        /* UTR Verification Card */
+        .utr-card {
+            background: #ffffff;
+            border-radius: var(--radius-xl);
+            border: 1px solid #fde68a;
+            box-shadow: 0 10px 28px rgba(180, 83, 9, 0.06);
+            padding: 20px;
+        }
+
+        .utr-header {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 14px;
+        }
+
+        .utr-icon {
+            width: 44px;
+            height: 44px;
+            border-radius: 14px;
+            background: #d1fae5;
+            color: var(--emerald-primary);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 20px;
+            flex-shrink: 0;
+        }
+
+        .utr-title {
+            font-size: 16px;
+            font-weight: 800;
+            color: var(--slate-900);
+        }
+
+        .utr-sub {
+            font-size: 12px;
+            color: var(--slate-500);
+            margin-top: 2px;
+        }
+
+        .utr-form {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+
+        .utr-row-2 {
+            display: grid;
+            grid-template-columns: 1.6fr 1fr;
+            gap: 8px;
+        }
+
+        .helper-hint {
+            font-size: 11.5px;
+            color: var(--slate-500);
+            margin-top: 4px;
+        }
+
+        .btn-submit-utr {
+            width: 100%;
+            padding: 13px 16px;
+            border-radius: 14px;
+            background: var(--emerald-primary);
+            color: #ffffff;
+            font-size: 14px;
+            font-weight: 800;
+            margin-top: 4px;
+            box-shadow: 0 6px 16px rgba(5, 150, 105, 0.22);
+        }
+
+        .btn-submit-utr:active {
+            transform: scale(0.98);
+        }
+
+        .utr-feed-wrap {
+            margin-top: 18px;
+            padding-top: 14px;
+            border-top: 1px solid var(--slate-100);
+        }
+
+        .utr-feed-head {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 10px;
+        }
+
+        .utr-feed-label {
+            font-size: 11px;
+            font-weight: 800;
+            text-transform: uppercase;
+            letter-spacing: 0.04em;
+            color: var(--slate-400);
+        }
+
+        .live-tag {
+            font-size: 11px;
+            font-weight: 700;
+            color: #065f46;
+            background: var(--emerald-light);
+            border: 1px solid #a7f3d0;
+            padding: 2px 8px;
+            border-radius: 999px;
+        }
+
+        .utr-list {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            max-height: 260px;
+            overflow-y: auto;
+        }
+
+        .utr-item {
+            background: var(--slate-50);
+            border: 1px solid var(--slate-200);
+            border-radius: 14px;
+            padding: 11px 12px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+        }
+
+        .utr-item-name {
+            font-size: 13px;
+            font-weight: 800;
+            color: var(--slate-900);
+        }
+
+        .badge-verified {
+            display: inline-block;
+            font-size: 10px;
+            font-weight: 800;
+            background: #d1fae5;
+            color: #065f46;
+            padding: 2px 7px;
+            border-radius: 999px;
+            margin-left: 4px;
+        }
+
+        .badge-pending {
+            display: inline-block;
+            font-size: 10px;
+            font-weight: 800;
+            background: #fef3c7;
+            color: #92400e;
+            padding: 2px 7px;
+            border-radius: 999px;
+            margin-left: 4px;
+        }
+
+        .utr-item-code {
+            font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+            font-size: 11.5px;
+            color: var(--slate-500);
+            margin-top: 3px;
+        }
+
+        .utr-item-amt {
+            background: #d1fae5;
+            color: #065f46;
+            font-size: 12.5px;
+            font-weight: 800;
+            padding: 5px 10px;
+            border-radius: 10px;
+            flex-shrink: 0;
+        }
+
+        /* =========================================================
+           MODALS & ADMIN DASHBOARD OVERLAY
+           ========================================================= */
+        .modal-backdrop {
+            position: fixed;
+            inset: 0;
+            z-index: 5000;
+            background: rgba(15, 23, 42, 0.72);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 16px;
+        }
+
+        .modal-box {
+            background: #ffffff;
+            border-radius: 24px;
+            width: 100%;
+            max-width: 360px;
+            padding: 22px 20px;
+            box-shadow: 0 24px 50px rgba(0, 0, 0, 0.35);
+            text-align: center;
+            position: relative;
+        }
+
+        .modal-icon {
+            width: 52px;
+            height: 52px;
+            border-radius: 16px;
+            background: var(--rose-light);
+            color: var(--rose-primary);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            margin: 0 auto 12px;
+        }
+
+        .modal-title {
+            font-size: 18px;
+            font-weight: 800;
+            color: var(--slate-900);
+        }
+
+        .modal-desc {
+            font-size: 12.5px;
+            color: var(--slate-500);
+            margin-top: 4px;
+        }
+
+        /* Touch Keypad for PIN */
+        .pin-dots-display {
+            display: flex;
+            justify-content: center;
+            gap: 12px;
+            margin: 16px 0;
+        }
+
+        .pin-dot {
+            width: 16px;
+            height: 16px;
+            border-radius: 50%;
+            border: 2px solid var(--slate-400);
+            background: transparent;
+            transition: all 0.12s ease;
+        }
+
+        .pin-dot.filled {
+            background: var(--rose-primary);
+            border-color: var(--rose-primary);
+            transform: scale(1.1);
+        }
+
+        .pin-error-txt {
+            font-size: 12px;
+            font-weight: 700;
+            color: #e11d48;
+            min-height: 18px;
+            margin-bottom: 8px;
+        }
+
+        .keypad-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 8px;
+            margin-bottom: 14px;
+        }
+
+        .key-btn {
+            padding: 14px 8px;
+            border-radius: 14px;
+            background: var(--slate-100);
+            color: var(--slate-900);
+            font-size: 18px;
+            font-weight: 800;
+            border: 1px solid var(--slate-200);
+        }
+
+        .key-btn:active {
+            background: var(--rose-light);
+            border-color: var(--rose-primary);
+            transform: scale(0.95);
+        }
+
+        .modal-btn-row {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 8px;
+        }
+
+        .btn-cancel {
+            padding: 12px;
+            border-radius: 12px;
+            background: var(--slate-100);
+            color: var(--slate-700);
+            font-size: 13px;
+            font-weight: 800;
+        }
+
+        .btn-unlock {
+            padding: 12px;
+            border-radius: 12px;
+            background: var(--rose-primary);
+            color: #ffffff;
+            font-size: 13px;
+            font-weight: 800;
+        }
+
+        /* Pay Fallback Modal Apps */
+        .upi-app-list {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            margin: 14px 0;
+            text-align: left;
+        }
+
+        .upi-app-link {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 11px 14px;
+            border-radius: 12px;
+            background: var(--slate-50);
+            border: 1px solid var(--slate-200);
+            color: var(--slate-900);
+            text-decoration: none;
+            font-size: 13px;
+            font-weight: 800;
+        }
+
+        /* Dedicated Admin Drawer/View */
+        #adminView {
+            min-height: 100vh;
+            background: var(--slate-100);
+            padding-bottom: 40px;
+        }
+
+        .admin-topbar {
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            background: var(--slate-900);
+            color: #ffffff;
+            padding: 14px 16px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 10px;
+        }
+
+        .admin-section {
+            background: #ffffff;
+            border-radius: 20px;
+            padding: 18px;
+            border: 1px solid var(--slate-200);
+            margin-bottom: 14px;
+        }
+
+        .admin-sec-title {
+            font-size: 15px;
+            font-weight: 800;
+            color: var(--slate-900);
+            margin-bottom: 4px;
+        }
+
+        .admin-sec-sub {
+            font-size: 12px;
+            color: var(--slate-500);
+            margin-bottom: 12px;
+        }
+
+        .field-label {
+            display: block;
+            font-size: 12px;
+            font-weight: 700;
+            color: var(--slate-700);
+            margin-bottom: 5px;
+        }
+
+        .admin-field-group {
+            margin-bottom: 12px;
+        }
+
+        .qr-admin-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 12px;
+            align-items: center;
+        }
+
+        .upload-dropzone {
+            border: 2px dashed #f43f5e;
+            background: var(--rose-light);
+            border-radius: 16px;
+            padding: 16px 10px;
+            text-align: center;
+            cursor: pointer;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .admin-qr-preview-box {
+            background: var(--slate-50);
+            border: 1px solid var(--slate-200);
+            border-radius: 16px;
+            padding: 10px;
+            text-align: center;
+        }
+
+        .admin-qr-preview-box img {
+            width: 110px;
+            height: 110px;
+            object-fit: contain;
+            margin: 0 auto;
+            background: #ffffff;
+            border-radius: 10px;
+            padding: 4px;
+        }
+
+        .quick-fund-row {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 6px;
+            margin-top: 8px;
+        }
+
+        .btn-chip-green {
+            padding: 6px 10px;
+            border-radius: 8px;
+            background: var(--emerald-light);
+            color: #065f46;
+            border: 1px solid #a7f3d0;
+            font-size: 12px;
+            font-weight: 800;
+        }
+
+        .admin-utr-row {
+            background: var(--slate-50);
+            border: 1px solid var(--slate-200);
+            border-radius: 12px;
+            padding: 10px 12px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 8px;
+            margin-bottom: 8px;
+        }
+
+        .btn-save-all {
+            width: 100%;
+            padding: 15px;
+            border-radius: 16px;
+            background: linear-gradient(135deg, #059669, #d97706);
+            color: #ffffff;
+            font-size: 15px;
+            font-weight: 800;
+            box-shadow: 0 10px 24px rgba(5, 150, 105, 0.25);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Toast Notification Banner -->
+    <div id="toastBox" class="hidden" role="status">
+        <span id="toastDot" class="toast-dot"></span>
+        <span id="toastMessage">Message</span>
+    </div>
+
+    <!-- Hidden Direct File Input for Quick QR Upload from Public Panel after Unlock -->
+    <input type="file" id="quickPublicQrFileInput" accept="image/*" class="hidden">
+
+    <!-- =========================================================
+         VIEW 1: PUBLIC FUNDRAISING PANEL
+         ========================================================= -->
+    <div id="publicView" class="container">
+
+        <!-- Top Header Bar -->
+        <div class="top-bar">
+            <span class="date-badge">🎂 <span id="publicBadgeDate">18 March • Mummy Birthday Gift</span></span>
+            <div class="top-actions">
+                <button type="button" id="btnShareTop" class="btn-pill btn-share">📤 Share</button>
+                <button type="button" id="btnOpenAdminTop" class="btn-pill btn-admin">🔒 Admin / Settings</button>
+            </div>
+        </div>
+
+        <!-- Main Festive Card -->
+        <div class="card">
+            <!-- Hero Banner -->
+            <div class="hero-banner">
+                <div class="avatar-wrap">
+                    <div class="avatar-inner">
+                        <img id="publicMummyPhoto" src="" alt="Mummy" class="hidden">
+                        <span id="publicMummyFallback">💐</span>
+                    </div>
+                    <span class="maa-tag">❤️ Maa</span>
+                </div>
+                <h1 id="publicEventTitle" class="hero-title">18 March — Mummy Ka Birthday Special Gift</h1>
+                <p class="hero-sub">
+                    Mummy ke birthday par ek pyara surprise gift dene ke liye <strong>₹<span id="heroGoalInline">50,000</span></strong> ikattha kar rahe hain. Aapka <strong>₹1, ₹2, ₹5 ya ₹10</strong> ka yogdaan bhi bahut keemti hai! 🙏❤️
+                </p>
+            </div>
+
+            <!-- Live Progress Bar Card -->
+            <div class="progress-box">
+                <div class="progress-header">
+                    <div>
+                        <div class="progress-label">Abhi Tak Jama Hua</div>
+                        <div class="progress-amount">
+                            ₹<span id="publicRaisedAmt">0</span>
+                            <span class="progress-goal">/ ₹<span id="publicGoalAmt">50,000</span></span>
+                        </div>
+                    </div>
+                    <div>
+                        <span id="publicPercentBadge" class="pct-badge">0% Pura</span>
+                        <div id="publicSupporterCount" class="supporter-txt">1 Contributor</div>
+                    </div>
+                </div>
+                <div class="bar-track">
+                    <div id="publicProgressBar" class="bar-fill" style="width: 2%;"></div>
+                </div>
+            </div>
+
+            <!-- Donation & Payment Controls -->
+            <div class="card-body">
+
+                <!-- 1. Quick Amount Selection -->
+                <div>
+                    <div class="section-row-head">
+                        <span class="section-title-sm">1. Apni Khushi Se Rashi Chunein:</span>
+                        <span class="chip-rose">Chhoti rashi bhi badi hai</span>
+                    </div>
+
+                    <div class="amt-grid">
+                        <button type="button" class="amt-btn" data-amt="1">₹1</button>
+                        <button type="button" class="amt-btn" data-amt="2">₹2</button>
+                        <button type="button" class="amt-btn" data-amt="5">₹5</button>
+                        <button type="button" class="amt-btn" data-amt="10">₹10</button>
+                    </div>
+
+                    <div class="input-wrap">
+                        <span class="input-prefix">₹</span>
+                        <input type="number" id="customAmountInput" min="1" inputmode="numeric" placeholder="Apni Marzi Se (Custom ₹ e.g. 21, 51, 101)" class="text-input with-prefix">
+                    </div>
+                </div>
+
+                <!-- 2. QR Code Display & Upload/Download -->
+                <div class="qr-box">
+                    <div class="scan-badge">📷 Scan & Pay (GPay / PhonePe / Paytm)</div>
+
+                    <div class="qr-frame">
+                        <img id="publicQrImg" src="" alt="Payment QR Code">
+                    </div>
+
+                    <p class="selected-amt-note">
+                        Selected Gift Amount: <span>₹<span id="selectedAmtDisplay">0</span></span>
+                    </p>
+
+                    <div class="qr-btn-row">
+                        <button type="button" id="btnDownloadQr" class="btn-sm btn-dark">⬇️ QR Download</button>
+                        <button type="button" id="btnUploadQrPublic" class="btn-sm btn-rose-soft">🖼️ QR Upload / Badlein</button>
+                    </div>
+                </div>
+
+                <!-- 3. UPI ID & Direct Payment Link -->
+                <div style="display: flex; flex-direction: column; gap: 10px;">
+                    <div class="upi-box">
+                        <div class="upi-meta">
+                            <div class="upi-payee">UPI ID • <span id="publicPayeeNameDisplay">Mummy Birthday Fund</span></div>
+                            <div id="publicUpiIdText" class="upi-id-val">Admin Panel se UPI ID jodein</div>
+                        </div>
+                        <button type="button" id="btnCopyUpi" class="btn-copy">📋 Copy UPI ID</button>
+                    </div>
+
+                    <button type="button" id="btnPayNowPrimary" class="btn-pay-primary">
+                        <span>⚡ Abhi Bhejein (Pay Karein)</span>
+                    </button>
+
+                    <button type="button" id="btnAddUpiLinkPublic" class="btn-link-secondary">
+                        <span>🔗 UPI ID / Link Jodein (Admin)</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- 4. Payment Verification / UTR Submit Card (No Wish/Dua section) -->
+        <div class="utr-card">
+            <div class="utr-header">
+                <div class="utr-icon">🧾</div>
+                <div>
+                    <h2 class="utr-title">Payment Verification / UTR Submit Karein</h2>
+                    <p class="utr-sub">Payment app (GPay, PhonePe, Paytm) se 12-digit UTR number yahan dalein</p>
+                </div>
+            </div>
+
+            <form id="utrSubmitForm" class="utr-form" novalidate>
+                <div class="utr-row-2">
+                    <input type="text" id="utrDonorName" placeholder="Aapka Naam (e.g. Aman)" class="text-input">
+                    <div style="position: relative;">
+                        <span class="input-prefix">₹</span>
+                        <input type="number" id="utrPaidAmount" min="1" inputmode="numeric" placeholder="Rashi (₹)" class="text-input with-prefix">
+                    </div>
+                </div>
+
+                <div>
+                    <input type="text" id="utrRefInput" maxlength="22" inputmode="numeric" placeholder="12-Digit UTR / UPI Ref No. (e.g. 412345678901)" class="text-input" style="font-family: monospace; letter-spacing: 0.04em;">
+                    <p class="helper-hint">ℹ️ Payment ke baad transaction receipt se 12-digit UTR number darj karein.</p>
+                </div>
+
+                <button type="submit" id="btnSubmitUtr" class="btn-submit-utr">✅ UTR Submit Karein</button>
+            </form>
+
+            <!-- Recent Submitted Payments List -->
+            <div class="utr-feed-wrap">
+                <div class="utr-feed-head">
+                    <span class="utr-feed-label">Recent Submitted Payments</span>
+                    <span class="live-tag">Live Log</span>
+                </div>
+                <div id="publicUtrList" class="utr-list"></div>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- =========================================================
+         VIEW 2: ADMIN DASHBOARD (Unlocked via 4-Digit PIN)
+         ========================================================= -->
+    <div id="adminView" class="hidden">
+        <div class="admin-topbar">
+            <div>
+                <div style="font-size: 15px; font-weight: 800;">🛡️ Admin Dashboard</div>
+                <div style="font-size: 11px; color: #94a3b8;">QR Code, UPI ID, Goal & UTR Logs</div>
+            </div>
+            <button type="button" id="btnExitAdmin" class="btn-pill btn-admin">← Back to Panel</button>
+        </div>
+
+        <div class="container" style="padding-top: 16px;">
+
+            <!-- Admin 1: QR Code Upload -->
+            <div class="admin-section">
+                <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 4px;">
+                    <div class="admin-sec-title">1. Payment QR Code Upload / Badlein</div>
+                    <button type="button" id="btnAdminResetQr" style="font-size: 11.5px; font-weight: 800; color: #e11d48; background: #fff1f2; padding: 5px 9px; border-radius: 8px;">Reset QR</button>
+                </div>
+                <p class="admin-sec-sub">Phone gallery se apna PhonePe, GPay ya Paytm QR code image upload karein</p>
+
+                <div class="qr-admin-grid">
+                    <label for="adminQrFileInput" class="upload-dropzone">
+                        <span style="font-size: 26px;">📤</span>
+                        <span style="font-size: 13px; font-weight: 800; color: #0f172a;">QR Photo Chunein</span>
+                        <span style="font-size: 11px; color: #64748b;">JPG / PNG Select Karein</span>
+                        <input type="file" id="adminQrFileInput" accept="image/*" class="hidden">
+                    </label>
+
+                    <div class="admin-qr-preview-box">
+                        <div style="font-size: 10px; font-weight: 800; color: #64748b; text-transform: uppercase; margin-bottom: 6px;">Current QR Preview</div>
+                        <img id="adminQrPreviewImg" src="" alt="Admin QR Preview">
+                    </div>
+                </div>
+            </div>
+
+            <!-- Admin 2: UPI ID & Payment Link -->
+            <div class="admin-section">
+                <div class="admin-sec-title">2. UPI ID & Payment Link Settings</div>
+                <p class="admin-sec-sub">Yahan apni UPI ID dalein taaki log ₹1, ₹2, ₹5, ₹10 seedha bhej sakein</p>
+
+                <div class="admin-field-group">
+                    <label class="field-label" for="adminUpiIdInput">Meri UPI ID (e.g. name@okaxis, 9876543210@ybl):</label>
+                    <input type="text" id="adminUpiIdInput" placeholder="yourname@upi" class="text-input">
+                </div>
+
+                <div class="admin-field-group">
+                    <label class="field-label" for="adminPayeeNameInput">Payee / Account Holder Name:</label>
+                    <input type="text" id="adminPayeeNameInput" placeholder="Mummy Birthday Fund" class="text-input">
+                </div>
+
+                <div class="admin-field-group" style="margin-bottom: 0;">
+                    <label class="field-label" for="adminCustomLinkInput">Custom Payment Link (Optional — Razorpay / Paytm URL):</label>
+                    <input type="url" id="adminCustomLinkInput" placeholder="https://razorpay.me/@yourname" class="text-input">
+                </div>
+            </div>
+
+            <!-- Admin 3: Goal & Collected Amount -->
+            <div class="admin-section">
+                <div class="admin-sec-title">3. Goal & Collected Amount Adjustment</div>
+                <p class="admin-sec-sub">Target goal aur abhi tak jama hui rashi update karein</p>
+
+                <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 10px;">
+                    <div>
+                        <label class="field-label" for="adminGoalInput">Target Goal (₹):</label>
+                        <input type="number" id="adminGoalInput" min="100" class="text-input">
+                    </div>
+                    <div>
+                        <label class="field-label" for="adminRaisedInput">Abhi Tak Jama (₹):</label>
+                        <input type="number" id="adminRaisedInput" min="0" class="text-input">
+                    </div>
+                </div>
+
+                <div class="quick-fund-row">
+                    <button type="button" class="btn-chip-green admin-quick-add" data-add="1">+₹1</button>
+                    <button type="button" class="btn-chip-green admin-quick-add" data-add="5">+₹5</button>
+                    <button type="button" class="btn-chip-green admin-quick-add" data-add="10">+₹10</button>
+                    <button type="button" class="btn-chip-green admin-quick-add" data-add="100">+₹100</button>
+                </div>
+            </div>
+
+            <!-- Admin 4: Change PIN & UTR Verification Logs -->
+            <div class="admin-section">
+                <div class="admin-sec-title">4. Security PIN & Full UTR Verification Logs</div>
+                <p class="admin-sec-sub">Naya 4-digit PIN set karein ya submit kiye gaye UTR verify/delete karein</p>
+
+                <div class="admin-field-group">
+                    <label class="field-label" for="adminNewPinInput">Naya 4-Digit PIN Set Karein (Optional):</label>
+                    <input type="password" id="adminNewPinInput" maxlength="4" inputmode="numeric" placeholder="••••" class="text-input" style="max-width: 140px; text-align: center; letter-spacing: 0.3em;">
+                </div>
+
+                <div style="font-size: 12px; font-weight: 800; color: var(--slate-800); margin: 14px 0 8px;">Full Unmasked UTR Entries:</div>
+                <div id="adminUtrList"></div>
+            </div>
+
+            <button type="button" id="btnSaveAdminAll" class="btn-save-all">💾 Save & Update Panel</button>
+        </div>
+    </div>
+
+
+    <!-- =========================================================
+         MODAL 1: 4-DIGIT PIN MODAL (Touch Keypad + Keyboard)
+         ========================================================= -->
+    <div id="pinGateModal" class="modal-backdrop hidden">
+        <div class="modal-box">
+            <div class="modal-icon">🔒</div>
+            <h3 class="modal-title">Admin Settings Unlock Karein</h3>
+            <p class="modal-desc">Aage badhne ke liye apna 4-digit PIN darj karein</p>
+
+            <!-- 4 Visual Dots -->
+            <div class="pin-dots-display" id="pinDotsContainer">
+                <span class="pin-dot"></span>
+                <span class="pin-dot"></span>
+                <span class="pin-dot"></span>
+                <span class="pin-dot"></span>
+            </div>
+
+            <div id="pinErrorMsg" class="pin-error-txt"></div>
+
+            <!-- Touch-Friendly Keypad (Works reliably on all mobile browsers/iframes) -->
+            <div class="keypad-grid">
+                <button type="button" class="key-btn pin-digit" data-digit="1">1</button>
+                <button type="button" class="key-btn pin-digit" data-digit="2">2</button>
+                <button type="button" class="key-btn pin-digit" data-digit="3">3</button>
+                <button type="button" class="key-btn pin-digit" data-digit="4">4</button>
+                <button type="button" class="key-btn pin-digit" data-digit="5">5</button>
+                <button type="button" class="key-btn pin-digit" data-digit="6">6</button>
+                <button type="button" class="key-btn pin-digit" data-digit="7">7</button>
+                <button type="button" class="key-btn pin-digit" data-digit="8">8</button>
+                <button type="button" class="key-btn pin-digit" data-digit="9">9</button>
+                <button type="button" id="btnPinClear" class="key-btn" style="font-size: 13px; color: #e11d48;">Clear</button>
+                <button type="button" class="key-btn pin-digit" data-digit="0">0</button>
+                <button type="button" id="btnPinBackspace" class="key-btn" style="font-size: 15px;">⌫</button>
+            </div>
+
+            <div class="modal-btn-row">
+                <button type="button" id="btnPinCancel" class="btn-cancel">Cancel</button>
+                <button type="button" id="btnPinUnlock" class="btn-unlock">Unlock Karein</button>
+            </div>
+        </div>
+    </div>
+
+
+    <!-- =========================================================
+         MODAL 2: PAYMENT APP / IFRAME FALLBACK POPUP
+         ========================================================= -->
+    <div id="payFallbackModal" class="modal-backdrop hidden">
+        <div class="modal-box" style="max-width: 390px;">
+            <div class="modal-icon" style="background: #d1fae5; color: #059669;">💸</div>
+            <h3 class="modal-title">₹<span id="payModalAmt">0</span> Bhejne ke liye</h3>
+            <p class="modal-desc">Apni pasandida UPI app chunein ya UPI ID copy karke payment karein:</p>
+
+            <div class="upi-box" style="margin-top: 12px; text-align: left;">
+                <div class="upi-meta">
+                    <div class="upi-payee">Pay To: <span id="payModalPayee">Mummy Birthday Fund</span></div>
+                    <div id="payModalUpiText" class="upi-id-val">UPI ID set nahi hai</div>
+                </div>
+                <button type="button" id="btnModalCopyUpi" class="btn-copy">📋 Copy</button>
+            </div>
+
+            <div class="upi-app-list">
+                <a id="linkGenericUpi" href="#" class="upi-app-link">
+                    <span>📱 Open Any UPI App (GPay / PhonePe / Paytm)</span>
+                    <span>→</span>
+                </a>
+                <a id="linkCustomUrl" href="#" target="_blank" rel="noopener noreferrer" class="upi-app-link hidden">
+                    <span>🌐 Open Custom Payment Link</span>
+                    <span>↗</span>
+                </a>
+            </div>
+
+            <button type="button" id="btnClosePayModal" class="btn-dark" style="width: 100%; padding: 12px; border-radius: 12px; font-size: 13px; font-weight: 800;">
+                Band Karein (Close)
+            </button>
+        </div>
+    </div>
+
+
+    <script>
+        (function () {
+            'use strict';
+
+            const STORAGE_KEY = 'mummy_bday_panel_v3';
+
+            // Embedded crisp SVG QR placeholder (works 100% offline with zero broken images)
+            const DEFAULT_QR_SVG = 'data:image/svg+xml;utf8,' + encodeURIComponent(
+                '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 220" width="220" height="220">' +
+                '<rect width="220" height="220" fill="#ffffff"/>' +
+                '<rect x="16" y="16" width="54" height="54" rx="6" fill="none" stroke="#0f172a" stroke-width="8"/>' +
+                '<rect x="30" y="30" width="26" height="26" rx="2" fill="#0f172a"/>' +
+                '<rect x="150" y="16" width="54" height="54" rx="6" fill="none" stroke="#0f172a" stroke-width="8"/>' +
+                '<rect x="164" y="30" width="26" height="26" rx="2" fill="#0f172a"/>' +
+                '<rect x="16" y="150" width="54" height="54" rx="6" fill="none" stroke="#0f172a" stroke-width="8"/>' +
+                '<rect x="30" y="164" width="26" height="26" rx="2" fill="#0f172a"/>' +
+                '<rect x="86" y="20" width="12" height="12" fill="#0f172a"/>' +
+                '<rect x="110" y="20" width="12" height="24" fill="#0f172a"/>' +
+                '<rect x="86" y="44" width="12" height="24" fill="#0f172a"/>' +
+                '<rect x="126" y="52" width="12" height="16" fill="#0f172a"/>' +
+                '<rect x="20" y="86" width="24" height="12" fill="#0f172a"/>' +
+                '<rect x="56" y="86" width="14" height="26" fill="#0f172a"/>' +
+                '<rect x="20" y="116" width="16" height="18" fill="#0f172a"/>' +
+                '<rect x="150" y="86" width="18" height="12" fill="#0f172a"/>' +
+                '<rect x="180" y="86" width="24" height="24" fill="#0f172a"/>' +
+                '<rect x="150" y="116" width="24" height="16" fill="#0f172a"/>' +
+                '<rect x="186" y="122" width="18" height="18" fill="#0f172a"/>' +
+                '<rect x="86" y="150" width="14" height="26" fill="#0f172a"/>' +
+                '<rect x="112" y="150" width="24" height="12" fill="#0f172a"/>' +
+                '<rect x="150" y="150" width="20" height="20" fill="#0f172a"/>' +
+                '<rect x="182" y="150" width="22" height="14" fill="#0f172a"/>' +
+                '<rect x="86" y="188" width="28" height="16" fill="#0f172a"/>' +
+                '<rect x="126" y="176" width="16" height="28" fill="#0f172a"/>' +
+                '<rect x="156" y="184" width="48" height="20" fill="#0f172a"/>' +
+                '<rect x="78" y="78" width="64" height="64" rx="14" fill="#fdf2f8" stroke="#be185d" stroke-width="3"/>' +
+                '<text x="110" y="106" font-family="Arial,sans-serif" font-size="11" font-weight="bold" fill="#be185d" text-anchor="middle">SCAN QR</text>' +
+                '<text x="110" y="122" font-family="Arial,sans-serif" font-size="9" font-weight="bold" fill="#0f172a" text-anchor="middle">MUMMY GIFT</text>' +
+                '</svg>'
+            );
+
+            const defaultState = {
+                selectedAmount: null, // Always starts unselected on page load
+                eventTitle: '18 March — Mummy Ka Birthday Special Gift',
+                badgeDate: '18 March • Mummy Birthday Gift',
+                goalAmount: 50000,
+                raisedAmount: 0,
+                upiId: '',
+                payeeName: 'Mummy Birthday Fund',
+                customPaymentLink: '',
+                qrDataUrl: '',
+                adminPin: '1950',
+                utrSubmissions: [
+                    {
+                        id: 101,
+                        name: 'Ek Shubhchintak',
+                        amount: 10,
+                        utr: '409812345678',
+                        verified: true,
+                        time: 'Aaj'
+                    }
+                ]
+            };
+
+            let state = loadState();
+            // Always reset selectedAmount to null on fresh page load so no button is stuck highlighted
+            state.selectedAmount = null;
+
+            let isAdminUnlocked = false;
+            let pendingPostUnlockAction = null; // 'dashboard' | 'quick_qr_upload'
+            let enteredPinBuffer = '';
+            let stagedAdminQrDataUrl = state.qrDataUrl || '';
+            let toastTimer = null;
+
+            function loadState() {
+                try {
+                    const raw = localStorage.getItem(STORAGE_KEY);
+                    if (!raw) return JSON.parse(JSON.stringify(defaultState));
+                    const parsed = JSON.parse(raw);
+                    return Object.assign({}, JSON.parse(JSON.stringify(defaultState)), parsed);
+                } catch (e) {
+                    return JSON.parse(JSON.stringify(defaultState));
+                }
+            }
+
+            function saveState() {
+                try {
+                    localStorage.setItem(STORAGE_KEY, JSON.stringify(state));
+                } catch (e) {
+                    showToast('Storage full ho gaya hai, chhoti image upload karein.', true);
+                }
+            }
+
+            function formatINR(num) {
+                const n = Math.max(0, Number(num) || 0);
+                return n.toLocaleString('en-IN');
+            }
+
+            function escapeHtml(str) {
+                const div = document.createElement('div');
+                div.textContent = String(str || '');
+                return div.innerHTML;
+            }
+
+            function maskUtr(utr) {
+                const clean = String(utr || '').trim();
+                if (clean.length <= 4) return clean;
+                return '••••••••' + clean.slice(-4);
+            }
+
+            function showToast(msg, isError) {
+                const box = document.getElementById('toastBox');
+                const dot = document.getElementById('toastDot');
+                const text = document.getElementById('toastMessage');
+                if (!box || !text) return;
+
+                text.textContent = msg;
+                if (isError) {
+                    dot.classList.add('error');
+                } else {
+                    dot.classList.remove('error');
+                }
+                box.classList.remove('hidden');
+
+                if (toastTimer) clearTimeout(toastTimer);
+                toastTimer = setTimeout(function () {
+                    box.classList.add('hidden');
+                }, 3200);
+            }
+
+            function copyTextToClipboard(text, successMsg) {
+                if (!text) {
+                    showToast('Pehle Admin Panel se UPI ID set karein.', true);
+                    return;
+                }
+                // Reliable fallback using temporary textarea + execCommand('copy') for sandboxed iframes
+                const ta = document.createElement('textarea');
+                ta.value = text;
+                ta.setAttribute('readonly', '');
+                ta.style.position = 'fixed';
+                ta.style.top = '-9999px';
+                ta.style.left = '-9999px';
+                document.body.appendChild(ta);
+                ta.select();
+                ta.setSelectionRange(0, 99999);
+
+                let copied = false;
+                try {
+                    copied = document.execCommand('copy');
+                } catch (err) {
+                    copied = false;
+                }
+                document.body.removeChild(ta);
+
+                if (copied) {
+                    showToast(successMsg || 'UPI ID copy ho gayi! ✅');
+                } else if (navigator.clipboard && navigator.clipboard.writeText) {
+                    navigator.clipboard.writeText(text).then(function () {
+                        showToast(successMsg || 'UPI ID copy ho gayi! ✅');
+                    }).catch(function () {
+                        showToast('Copy nahi ho paya, manually select karke copy karein.', true);
+                    });
+                } else {
+                    showToast('Copy nahi ho paya, manually select karke copy karein.', true);
+                }
+            }
+
+            // =========================================================
+            // RENDER PUBLIC VIEW
+            // =========================================================
+            function renderPublicView() {
+                document.getElementById('publicBadgeDate').textContent = state.badgeDate;
+                document.getElementById('publicEventTitle').textContent = state.eventTitle;
+
+                const goal = Math.max(100, Number(state.goalAmount) || 50000);
+                const raised = Math.max(0, Number(state.raisedAmount) || 0);
+                const pct = Math.min(100, Math.round((raised / goal) * 100));
+
+                document.getElementById('heroGoalInline').textContent = formatINR(goal);
+                document.getElementById('publicRaisedAmt').textContent = formatINR(raised);
+                document.getElementById('publicGoalAmt').textContent = formatINR(goal);
+                document.getElementById('publicPercentBadge').textContent = pct + '% Pura';
+                document.getElementById('publicProgressBar').style.width = Math.max(2, pct) + '%';
+
+                const count = Array.isArray(state.utrSubmissions) ? state.utrSubmissions.length : 0;
+                document.getElementById('publicSupporterCount').textContent = count + (count === 1 ? ' Contributor' : ' Contributors');
+
+                // QR Image
+                const qrImg = document.getElementById('publicQrImg');
+                qrImg.src = state.qrDataUrl ? state.qrDataUrl : DEFAULT_QR_SVG;
+
+                // UPI Display
+                document.getElementById('publicPayeeNameDisplay').textContent = state.payeeName || 'Mummy Birthday Fund';
+                const upiTextEl = document.getElementById('publicUpiIdText');
+                if (state.upiId && state.upiId.trim()) {
+                    upiTextEl.textContent = state.upiId.trim();
+                    upiTextEl.style.color = '#0f172a';
+                } else {
+                    upiTextEl.textContent = 'Admin Panel se UPI ID jodein';
+                    upiTextEl.style.color = '#64748b';
+                }
+
+                updateAmountSelectionUI();
+                renderPublicUtrList();
+            }
+
+            function updateAmountSelectionUI() {
+                const buttons = document.querySelectorAll('.amt-btn');
+                buttons.forEach(function (btn) {
+                    const val = Number(btn.getAttribute('data-amt'));
+                    if (state.selectedAmount !== null && val === Number(state.selectedAmount)) {
+                        btn.classList.add('selected');
+                    } else {
+                        btn.classList.remove('selected');
+                    }
+                });
+
+                const displayAmt = state.selectedAmount ? Number(state.selectedAmount) : 0;
+                document.getElementById('selectedAmtDisplay').textContent = formatINR(displayAmt);
+
+                const payBtn = document.getElementById('btnPayNowPrimary');
+                payBtn.innerHTML = displayAmt > 0
+                    ? '<span>⚡ Abhi ₹' + formatINR(displayAmt) + ' Bhejein (Pay Karein)</span>'
+                    : '<span>⚡ Abhi Bhejein (Pay Karein)</span>';
+            }
+
+            function renderPublicUtrList() {
+                const container = document.getElementById('publicUtrList');
+                container.innerHTML = '';
+
+                if (!state.utrSubmissions || state.utrSubmissions.length === 0) {
+                    container.innerHTML = '<div style="text-align:center; font-size:12px; color:#94a3b8; padding:12px;">Abhi tak koi payment submit nahi hui hai.</div>';
+                    return;
+                }
+
+                state.utrSubmissions.forEach(function (item) {
+                    const row = document.createElement('div');
+                    row.className = 'utr-item';
+
+                    const badgeHtml = item.verified
+                        ? '<span class="badge-verified">Verified ✓</span>'
+                        : '<span class="badge-pending">Pending</span>';
+
+                    row.innerHTML =
+                        '<div style="min-width:0;">' +
+                            '<div class="utr-item-name">' + escapeHtml(item.name) + badgeHtml + '</div>' +
+                            '<div class="utr-item-code">UTR: ' + escapeHtml(maskUtr(item.utr)) + ' • ' + escapeHtml(item.time || 'Aaj') + '</div>' +
+                        '</div>' +
+                        '<div class="utr-item-amt">+₹' + formatINR(item.amount) + '</div>';
+
+                    container.appendChild(row);
+                });
+            }
+
+            // =========================================================
+            // QUICK AMOUNT SELECTION (Unselected on load, toggleable)
+            // =========================================================
+            function handleQuickAmountClick(amt) {
+                const numeric = Number(amt);
+                const customInput = document.getElementById('customAmountInput');
+                const utrAmtInput = document.getElementById('utrPaidAmount');
+
+                if (state.selectedAmount === numeric) {
+                    // Clicking same button again deselects it
+                    state.selectedAmount = null;
+                    utrAmtInput.value = '';
+                } else {
+                    state.selectedAmount = numeric;
+                    utrAmtInput.value = numeric;
+                }
+                customInput.value = '';
+                updateAmountSelectionUI();
+            }
+
+            function handleCustomAmountInput(val) {
+                const parsed = parseInt(val, 10);
+                const utrAmtInput = document.getElementById('utrPaidAmount');
+
+                if (!isNaN(parsed) && parsed > 0) {
+                    state.selectedAmount = parsed;
+                    utrAmtInput.value = parsed;
+                } else {
+                    state.selectedAmount = null;
+                    utrAmtInput.value = '';
+                }
+                updateAmountSelectionUI();
+            }
+
+            // =========================================================
+            // PAYMENT LINK / UPI DEEP LINK HANDLER
+            // =========================================================
+            function buildUpiUri(amount) {
+                const upi = (state.upiId || '').trim();
+                const pn = encodeURIComponent((state.payeeName || 'Mummy Birthday Fund').trim());
+                const tn = encodeURIComponent('Mummy Birthday Gift');
+                let uri = 'upi://pay?pa=' + encodeURIComponent(upi) + '&pn=' + pn + '&cu=INR&tn=' + tn;
+                if (amount && Number(amount) > 0) {
+                    uri += '&am=' + encodeURIComponent(String(amount));
+                }
+                return uri;
+            }
+
+            function handlePayNowClick() {
+                const amount = state.selectedAmount && Number(state.selectedAmount) > 0 ? Number(state.selectedAmount) : 0;
+                const upi = (state.upiId || '').trim();
+                const customLink = (state.customPaymentLink || '').trim();
+
+                if (!upi && !customLink) {
+                    showToast('Pehle Admin Panel se apni UPI ID ya Payment Link jodein!', true);
+                    openPinGate('dashboard');
+                    return;
+                }
+
+                // Populate and open Payment App / Fallback Modal so button ALWAYS gives immediate interactive feedback
+                document.getElementById('payModalAmt').textContent = amount > 0 ? formatINR(amount) : 'Apni Marzi';
+                document.getElementById('payModalPayee').textContent = state.payeeName || 'Mummy Birthday Fund';
+                document.getElementById('payModalUpiText').textContent = upi || 'Custom Link Mode';
+
+                const genericLinkEl = document.getElementById('linkGenericUpi');
+                const customLinkEl = document.getElementById('linkCustomUrl');
+
+                if (upi) {
+                    const upiHref = buildUpiUri(amount);
+                    genericLinkEl.href = upiHref;
+                    genericLinkEl.classList.remove('hidden');
+                } else {
+                    genericLinkEl.classList.add('hidden');
+                }
+
+                if (customLink) {
+                    customLinkEl.href = customLink;
+                    customLinkEl.classList.remove('hidden');
+                } else {
+                    customLinkEl.classList.add('hidden');
+                }
+
+                document.getElementById('payFallbackModal').classList.remove('hidden');
+
+                // Also attempt direct launch if on mobile
+                if (customLink && !upi) {
+                    window.open(customLink, '_blank', 'noopener,noreferrer');
+                } else if (upi) {
+                    try {
+                        window.location.href = buildUpiUri(amount);
+                    } catch (e) {
+                        // Modal remains open as reliable fallback
+                    }
+                }
+            }
+
+            // =========================================================
+            // QR DOWNLOAD & IMAGE COMPRESSION
+            // =========================================================
+            function downloadCurrentQr() {
+                const src = state.qrDataUrl ? state.qrDataUrl : DEFAULT_QR_SVG;
+                const a = document.createElement('a');
+                a.href = src;
+                a.download = 'Mummy_Birthday_Gift_QR.png';
+                document.body.appendChild(a);
+                a.click();
+                document.body.removeChild(a);
+                showToast('QR Code download shuru ho gaya hai! ⬇️');
+            }
+
+            function processImageFile(file, callback) {
+                if (!file || !file.type.startsWith('image/')) {
+                    showToast('Kripya sirf image file (JPG/PNG) chunein.', true);
+                    return;
+                }
+                const reader = new FileReader();
+                reader.onload = function (ev) {
+                    const img = new Image();
+                    img.onload = function () {
+                        const canvas = document.createElement('canvas');
+                        const maxSize = 600;
+                        let w = img.width;
+                        let h = img.height;
+                        if (w > maxSize || h > maxSize) {
+                            if (w > h) {
+                                h = Math.round((h * maxSize) / w);
+                                w = maxSize;
+                            } else {
+                                w = Math.round((w * maxSize) / h);
+                                h = maxSize;
+                            }
+                        }
+                        canvas.width = w;
+                        canvas.height = h;
+                        const ctx = canvas.getContext('2d');
+                        ctx.drawImage(img, 0, 0, w, h);
+                        callback(canvas.toDataURL('image/jpeg', 0.85));
+                    };
+                    img.src = ev.target.result;
+                };
+                reader.readAsDataURL(file);
+            }
+
+            // =========================================================
+            // UTR SUBMISSION HANDLER
+            // =========================================================
+            function handleUtrFormSubmit(e) {
+                e.preventDefault();
+                const nameEl = document.getElementById('utrDonorName');
+                const amtEl = document.getElementById('utrPaidAmount');
+                const utrEl = document.getElementById('utrRefInput');
+
+                const name = nameEl.value.trim();
+                const amount = parseInt(amtEl.value, 10);
+                const rawUtr = utrEl.value.trim().replace(/\s+/g, '');
+
+                if (!name) {
+                    showToast('Kripya apna naam darj karein.', true);
+                    nameEl.focus();
+                    return;
+                }
+                if (isNaN(amount) || amount < 1) {
+                    showToast('Kripya sahi rashi (₹) darj karein.', true);
+                    amtEl.focus();
+                    return;
+                }
+                if (!/^[a-zA-Z0-9]{12,22}$/.test(rawUtr)) {
+                    showToast('Kripya sahi 12-digit UTR / Reference Number darj karein.', true);
+                    utrEl.focus();
+                    return;
+                }
+
+                const alreadyExists = state.utrSubmissions.some(function (item) {
+                    return String(item.utr).toLowerCase() === rawUtr.toLowerCase();
+                });
+                if (alreadyExists) {
+                    showToast('Yeh UTR number pehle se darj ho chuka hai!', true);
+                    return;
+                }
+
+                state.utrSubmissions.unshift({
+                    id: Date.now(),
+                    name: name,
+                    amount: amount,
+                    utr: rawUtr,
+                    verified: false,
+                    time: 'Abhi'
+                });
+                state.raisedAmount = (Number(state.raisedAmount) || 0) + amount;
+                saveState();
+
+                nameEl.value = '';
+                utrEl.value = '';
+                renderPublicView();
+                showToast('Dhanyavaad! Aapka UTR submit ho gaya hai ✅');
+            }
+
+            // =========================================================
+            // PIN MODAL & ADMIN DASHBOARD
+            // =========================================================
+            function openPinGate(actionAfterUnlock) {
+                pendingPostUnlockAction = actionAfterUnlock || 'dashboard';
+                if (isAdminUnlocked) {
+                    executePostUnlockAction();
+                    return;
+                }
+                enteredPinBuffer = '';
+                updatePinDotsUI();
+                document.getElementById('pinErrorMsg').textContent = '';
+                document.getElementById('pinGateModal').classList.remove('hidden');
+            }
+
+            function closePinGate() {
+                document.getElementById('pinGateModal').classList.add('hidden');
+                enteredPinBuffer = '';
+                updatePinDotsUI();
+            }
+
+            function updatePinDotsUI() {
+                const dots = document.querySelectorAll('#pinDotsContainer .pin-dot');
+                dots.forEach(function (dot, idx) {
+                    if (idx < enteredPinBuffer.length) {
+                        dot.classList.add('filled');
+                    } else {
+                        dot.classList.remove('filled');
+                    }
+                });
+            }
+
+            function handlePinDigitPress(digit) {
+                if (enteredPinBuffer.length >= 4) return;
+                enteredPinBuffer += String(digit);
+                document.getElementById('pinErrorMsg').textContent = '';
+                updatePinDotsUI();
+
+                if (enteredPinBuffer.length === 4) {
+                    setTimeout(verifyPinBuffer, 120);
+                }
+            }
+
+            function verifyPinBuffer() {
+                const correctPin = String(state.adminPin || '1950');
+                if (enteredPinBuffer === correctPin) {
+                    isAdminUnlocked = true;
+                    closePinGate();
+                    executePostUnlockAction();
+                } else {
+                    document.getElementById('pinErrorMsg').textContent = 'Galat PIN! Kripya dobara koshish karein.';
+                    enteredPinBuffer = '';
+                    updatePinDotsUI();
+                }
+            }
+
+            function executePostUnlockAction() {
+                if (pendingPostUnlockAction === 'quick_qr_upload') {
+                    // Open Admin Panel and trigger file picker right away
+                    openAdminDashboard();
+                    const fileInput = document.getElementById('adminQrFileInput');
+                    if (fileInput) {
+                        setTimeout(function () { fileInput.click(); }, 150);
+                    }
+                } else {
+                    openAdminDashboard();
+                }
+            }
+
+            function openAdminDashboard() {
+                stagedAdminQrDataUrl = state.qrDataUrl || '';
+                document.getElementById('adminQrPreviewImg').src = stagedAdminQrDataUrl ? stagedAdminQrDataUrl : DEFAULT_QR_SVG;
+                document.getElementById('adminUpiIdInput').value = state.upiId || '';
+                document.getElementById('adminPayeeNameInput').value = state.payeeName || 'Mummy Birthday Fund';
+                document.getElementById('adminCustomLinkInput').value = state.customPaymentLink || '';
+                document.getElementById('adminGoalInput').value = state.goalAmount || 50000;
+                document.getElementById('adminRaisedInput').value = state.raisedAmount || 0;
+                document.getElementById('adminNewPinInput').value = '';
+
+                renderAdminUtrLogs();
+
+                document.getElementById('publicView').classList.add('hidden');
+                document.getElementById('adminView').classList.remove('hidden');
+                window.scrollTo(0, 0);
+            }
+
+            function exitAdminDashboard() {
+                document.getElementById('adminView').classList.add('hidden');
+                document.getElementById('publicView').classList.remove('hidden');
+                renderPublicView();
+                window.scrollTo(0, 0);
+            }
+
+            function renderAdminUtrLogs() {
+                const container = document.getElementById('adminUtrList');
+                container.innerHTML = '';
+
+                if (!state.utrSubmissions || state.utrSubmissions.length === 0) {
+                    container.innerHTML = '<div style="font-size:12px; color:#94a3b8;">Koi UTR log maujood nahi hai.</div>';
+                    return;
+                }
+
+                state.utrSubmissions.forEach(function (item, index) {
+                    const row = document.createElement('div');
+                    row.className = 'admin-utr-row';
+
+                    const verifyBtnStyle = item.verified
+                        ? 'background:#059669; color:#ffffff;'
+                        : 'background:#fef3c7; color:#92400e;';
+                    const verifyBtnText = item.verified ? 'Verified ✓' : 'Approve';
+
+                    row.innerHTML =
+                        '<div style="min-width:0;">' +
+                            '<div style="font-size:13px; font-weight:800; color:#0f172a;">' + escapeHtml(item.name) + ' (+₹' + formatINR(item.amount) + ')</div>' +
+                            '<div style="font-size:11.5px; font-family:monospace; color:#475569; word-break:break-all;">UTR: ' + escapeHtml(item.utr) + '</div>' +
+                        '</div>' +
+                        '<div style="display:flex; gap:6px; flex-shrink:0;">' +
+                            '<button type="button" class="admin-verify-utr" data-idx="' + index + '" style="padding:6px 10px; border-radius:8px; font-size:11px; font-weight:800; ' + verifyBtnStyle + '">' + verifyBtnText + '</button>' +
+                            '<button type="button" class="admin-del-utr" data-idx="' + index + '" style="padding:6px 9px; border-radius:8px; font-size:11px; font-weight:800; background:#fee2e2; color:#b91c1c;">Delete</button>' +
+                        '</div>';
+
+                    container.appendChild(row);
+                });
+
+                // Attach event listeners to dynamic buttons
+                container.querySelectorAll('.admin-verify-utr').forEach(function (btn) {
+                    btn.addEventListener('click', function () {
+                        const idx = Number(btn.getAttribute('data-idx'));
+                        if (state.utrSubmissions[idx]) {
+                            state.utrSubmissions[idx].verified = !state.utrSubmissions[idx].verified;
+                            saveState();
+                            renderAdminUtrLogs();
+                            showToast(state.utrSubmissions[idx].verified ? 'UTR Verified mark ho gaya! ✅' : 'Status Pending kiya gaya.');
+                        }
+                    });
+                });
+
+                container.querySelectorAll('.admin-del-utr').forEach(function (btn) {
+                    btn.addEventListener('click', function () {
+                        const idx = Number(btn.getAttribute('data-idx'));
+                        const target = state.utrSubmissions[idx];
+                        if (target) {
+                            state.raisedAmount = Math.max(0, (Number(state.raisedAmount) || 0) - (Number(target.amount) || 0));
+                            document.getElementById('adminRaisedInput').value = state.raisedAmount;
+                            state.utrSubmissions.splice(idx, 1);
+                            saveState();
+                            renderAdminUtrLogs();
+                            showToast('UTR record delete ho gaya.');
+                        }
+                    });
+                });
+            }
+
+            function saveAdminSettings() {
+                state.qrDataUrl = stagedAdminQrDataUrl;
+                state.upiId = document.getElementById('adminUpiIdInput').value.trim();
+                state.payeeName = document.getElementById('adminPayeeNameInput').value.trim() || 'Mummy Birthday Fund';
+                state.customPaymentLink = document.getElementById('adminCustomLinkInput').value.trim();
+
+                const newGoal = parseInt(document.getElementById('adminGoalInput').value, 10);
+                const newRaised = parseInt(document.getElementById('adminRaisedInput').value, 10);
+                const newPin = document.getElementById('adminNewPinInput').value.trim();
+
+                if (!isNaN(newGoal) && newGoal >= 100) state.goalAmount = newGoal;
+                if (!isNaN(newRaised) && newRaised >= 0) state.raisedAmount = newRaised;
+
+                if (newPin.length > 0) {
+                    if (/^\d{4}$/.test(newPin)) {
+                        state.adminPin = newPin;
+                        document.getElementById('adminNewPinInput').value = '';
+                    } else {
+                        showToast('Naya PIN exact 4 digits ka hona chahiye!', true);
+                        return;
+                    }
+                }
+
+                saveState();
+                showToast('Sabhi settings save ho gayi hain! ✅');
+                exitAdminDashboard();
+            }
+
+            // =========================================================
+            // WIRE ALL EVENT LISTENERS CLEANLY ON DOMContentLoaded
+            // =========================================================
+            document.addEventListener('DOMContentLoaded', function () {
+                renderPublicView();
+
+                // Top Bar Buttons
+                document.getElementById('btnShareTop').addEventListener('click', function () {
+                    const shareTxt = '18 March ko Mummy ke birthday surprise gift ke liye aap bhi ₹1, ₹2, ₹5 ya ₹10 ka yogdaan de sakte hain! ❤️🎂';
+                    copyTextToClipboard(shareTxt + ' ' + window.location.href, 'Invitation message copy ho gaya! WhatsApp par paste karein 📋');
+                });
+
+                document.getElementById('btnOpenAdminTop').addEventListener('click', function () {
+                    openPinGate('dashboard');
+                });
+
+                // Quick Amount Buttons (₹1, ₹2, ₹5, ₹10)
+                document.querySelectorAll('.amt-btn').forEach(function (btn) {
+                    btn.addEventListener('click', function () {
+                        handleQuickAmountClick(btn.getAttribute('data-amt'));
+                    });
+                });
+
+                // Custom Amount Input
+                document.getElementById('customAmountInput').addEventListener('input', function (e) {
+                    handleCustomAmountInput(e.target.value);
+                });
+
+                // QR Download & QR Upload
+                document.getElementById('btnDownloadQr').addEventListener('click', downloadCurrentQr);
+
+                document.getElementById('btnUploadQrPublic').addEventListener('click', function () {
+                    openPinGate('quick_qr_upload');
+                });
+
+                // UPI Copy, Pay Button & UPI Link Edit
+                document.getElementById('btnCopyUpi').addEventListener('click', function () {
+                    copyTextToClipboard((state.upiId || '').trim(), 'UPI ID copy ho gayi! ✅');
+                });
+
+                document.getElementById('btnPayNowPrimary').addEventListener('click', handlePayNowClick);
+
+                document.getElementById('btnAddUpiLinkPublic').addEventListener('click', function () {
+                    openPinGate('dashboard');
+                });
+
+                // UTR Form Submit
+                document.getElementById('utrSubmitForm').addEventListener('submit', handleUtrFormSubmit);
+
+                // PIN Modal Keypad & Controls
+                document.querySelectorAll('.pin-digit').forEach(function (btn) {
+                    btn.addEventListener('click', function () {
+                        handlePinDigitPress(btn.getAttribute('data-digit'));
+                    });
+                });
+
+                document.getElementById('btnPinClear').addEventListener('click', function () {
+                    enteredPinBuffer = '';
+                    document.getElementById('pinErrorMsg').textContent = '';
+                    updatePinDotsUI();
+                });
+
+                document.getElementById('btnPinBackspace').addEventListener('click', function () {
+                    enteredPinBuffer = enteredPinBuffer.slice(0, -1);
+                    document.getElementById('pinErrorMsg').textContent = '';
+                    updatePinDotsUI();
+                });
+
+                document.getElementById('btnPinCancel').addEventListener('click', closePinGate);
+                document.getElementById('btnPinUnlock').addEventListener('click', verifyPinBuffer);
+
+                // Physical Keyboard support when PIN Modal is visible
+                document.addEventListener('keydown', function (e) {
+                    const modal = document.getElementById('pinGateModal');
+                    if (modal.classList.contains('hidden')) return;
+                    if (/^[0-9]$/.test(e.key)) {
+                        handlePinDigitPress(e.key);
+                    } else if (e.key === 'Backspace') {
+                        enteredPinBuffer = enteredPinBuffer.slice(0, -1);
+                        updatePinDotsUI();
+                    } else if (e.key === 'Enter') {
+                        verifyPinBuffer();
+                    } else if (e.key === 'Escape') {
+                        closePinGate();
+                    }
+                });
+
+                // Pay Fallback Modal Controls
+                document.getElementById('btnModalCopyUpi').addEventListener('click', function () {
+                    copyTextToClipboard((state.upiId || '').trim(), 'UPI ID copy ho gayi! ✅');
+                });
+
+                document.getElementById('btnClosePayModal').addEventListener('click', function () {
+                    document.getElementById('payFallbackModal').classList.add('hidden');
+                });
+
+                // Admin Dashboard Controls
+                document.getElementById('btnExitAdmin').addEventListener('click', exitAdminDashboard);
+
+                document.getElementById('adminQrFileInput').addEventListener('change', function (e) {
+                    const file = e.target.files && e.target.files[0];
+                    if (!file) return;
+                    processImageFile(file, function (compressedDataUrl) {
+                        stagedAdminQrDataUrl = compressedDataUrl;
+                        document.getElementById('adminQrPreviewImg').src = compressedDataUrl;
+                        showToast('Nayi QR photo select ho gayi! Neeche Save button dabayein.');
+                    });
+                    e.target.value = '';
+                });
+
+                document.getElementById('btnAdminResetQr').addEventListener('click', function () {
+                    stagedAdminQrDataUrl = '';
+                    document.getElementById('adminQrPreviewImg').src = DEFAULT_QR_SVG;
+                    showToast('QR code default par reset kiya gaya.');
+                });
+
+                document.querySelectorAll('.admin-quick-add').forEach(function (btn) {
+                    btn.addEventListener('click', function () {
+                        const addVal = Number(btn.getAttribute('data-add')) || 0;
+                        const input = document.getElementById('adminRaisedInput');
+                        input.value = (parseInt(input.value, 10) || 0) + addVal;
+                    });
+                });
+
+                document.getElementById('btnSaveAdminAll').addEventListener('click', saveAdminSettings);
+            });
+        })();
+    </script>
+</body>
+</html>
